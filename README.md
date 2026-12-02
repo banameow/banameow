@@ -19,9 +19,9 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 09 November 2024 - To: 30 November 2026
+From: 09 November 2024 - To: 01 December 2026
 
-Total Time: 810 hrs 45 mins
+Total Time: 810 hrs 47 mins
 
 Python                             171 hrs 12 mins       >>>>>--------------------   18.24 %
 Java                               135 hrs               >>>>---------------------   14.38 %
